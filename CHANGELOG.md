@@ -1,3 +1,9 @@
+## [1.4.3](https://github.com/Nyrrell/tgtg-notifier/compare/1.4.2...1.4.3) (2026-11-30)
+
+### Bug Fixes
+
+* **deps:** update dependencies and override sqlite3 to v6 ([d880bdc](https://github.com/Nyrrell/tgtg-notifier/commit/d880bdc67a2611ffc208870e9ee1d5e5176320f5))
+
 ## [1.4.2](https://github.com/Nyrrell/tgtg-notifier/compare/1.4.1...1.4.2) (2026-06-21)
 
 
